@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Clerk keyless dev credentials (auto-generated, contains real secrets)
+.clerk/
+
+# Next.js
+.next/
+out/
+
+# Rust build output
+target/
+
+# Environment files — never commit real values
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Build outputs
+dist/
+build/
+
+# Turborepo
+.turbo/

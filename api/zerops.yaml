@@ -1,0 +1,17 @@
+zerops:
+  - setup: api
+    build:
+      base: rust@stable
+      buildCommands:
+        - touch src/main.rs
+        - cargo build --release
+      deployFiles:
+        - .
+    run:
+      base: rust@stable
+      ports:
+        - port: 8080
+          httpSupport: true
+      envVariables:
+        DATABASE_URL: postgresql://${db_user}:${db_password}@db:${db_port}/${db_dbName}
+      start: zsc noop --silent
